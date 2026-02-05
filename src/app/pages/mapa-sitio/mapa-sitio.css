@@ -1,0 +1,68 @@
+/* Estilo Base Tarjetas */
+.map-card-dark {
+    background: #1e1e26;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.card-header-neon {
+    padding: 12px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    font-size: 0.9rem;
+}
+
+.bg-neon-blue { background: linear-gradient(90deg, #00d2ff, #3a7bd5); }
+.bg-neon-gray { background: linear-gradient(90deg, #333, #000); }
+.bg-neon-red { background: linear-gradient(90deg, #ff416c, #ff4b2b); }
+
+.card-body-dark { padding: 25px; }
+
+/* Estilo de los Items (Flechas y Texto) */
+.card-body-dark li, .card-body-dark a {
+    color: #ffffff !important;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    padding: 8px 0;
+    transition: 0.3s;
+}
+
+.card-body-dark a:hover {
+    color: #00d2ff !important;
+    transform: translateX(5px);
+}
+
+/* Color específico para hijos en Estructura */
+.item-child {
+    color: #00d2ff !important;
+    font-size: 0.9rem;
+    padding-left: 15px !important; /* Sangría para jerarquía */
+}
+
+.item-child i {
+    font-size: 0.8rem;
+}
+
+/* MARCO DEGRADADO DE EXPLICACIÓN */
+.gradient-border-box {
+    background: linear-gradient(45deg, #00d2ff, #ff416c, #3a7bd5, #00f2fe);
+    padding: 4px; 
+    border-radius: 25px;
+    box-shadow: 0 0 25px rgba(0, 210, 255, 0.2);
+}
+
+.explanation-content {
+    background: #1a1a21;
+    color: white;
+    border-radius: 21px;
+}
+
+.code-example-box {
+    background: rgba(0, 0, 0, 0.3);
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}

@@ -1,0 +1,102 @@
+/* 1. Contenedor de la Tarjeta */
+.custom-card {
+  border-radius: 25px !important;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: white;
+}
+
+.custom-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.1) !important;
+}
+
+/* 2. Parte Superior (Gradiente Oscuro) */
+.card-top {
+  height: 140px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.text-overline {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-weight: bold;
+}
+
+/* 3. El círculo del icono (Cruza las dos zonas) */
+.icon-badge {
+  width: 60px;
+  height: 60px;
+  background: #3b5bdb; 
+  border-radius: 50%;
+  position: absolute;
+  bottom: -30px; 
+  left: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 1.8rem; /* Tamaño de icono ajustado */
+  border: 4px solid white;
+  z-index: 2;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Asegura que el icono de Bootstrap esté bien centrado */
+.icon-badge i {
+  line-height: 1;
+  display: flex;
+}
+
+/* 4. Parte Inferior (Blanca) */
+.card-bottom {
+  background: white;
+  padding: 45px 25px 25px 25px; 
+  text-align: left;
+}
+
+.card-bottom h4 {
+  margin-bottom: 10px;
+  color: #212529;
+}
+
+/* 5. Colores de los Gradientes */
+.bg-gradient-purple { background: linear-gradient(180deg, #1a1a2e 0%, #3b3b58 100%); }
+.bg-gradient-green  { background: linear-gradient(180deg, #0f2027 0%, #2c5364 100%); }
+.bg-gradient-red    { background: linear-gradient(180deg, #230707 0%, #441313 100%); }
+
+/* Ajustar el color del círculo según el gradiente */
+.bg-gradient-green .icon-badge { background: #20c997; }
+.bg-gradient-red .icon-badge { background: #fa5252; }
+
+/* 6. Estilos para la Pantalla Emergente (Modal) */
+.modal-content {
+  border-radius: 20px;
+  border: none;
+}
+
+.modal-header {
+  padding: 1.5rem 1.5rem 0.5rem;
+}
+
+.modal-body {
+  padding: 1.5rem;
+}
+
+/* Estilo para el bloque de código */
+code {
+  font-family: 'Fira Code', 'Courier New', monospace;
+  font-size: 0.9rem;
+  color: #d63384;
+  word-wrap: break-word;
+}
+
+.bg-code {
+  background-color: #f8f9fa;
+  border: 1px solid #e9ecef;
+}

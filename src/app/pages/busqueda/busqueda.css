@@ -1,0 +1,73 @@
+/*
+  ANALOGÍA DE ENCAPSULAMIENTO:
+  En Angular, los estilos que pones aquí son como "Las reglas de mi casa".
+  Solo afectan a este componente (app-busqueda) y no se filtran ni afectan a los vecinos (otros componentes).
+  Incluso si usas una clase genérica como "h1", solo cambiará los h1 de este componente.
+*/
+/* 1. Fondo y Espaciado General */
+.container {
+  max-width: 1200px; /* Evita que el contenido se estire demasiado en pantallas gigantes */
+  padding-bottom: 50px;
+}
+
+/* 2. Estilo de las Tarjetas (Cards) */
+.hover-card {
+  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1); /* Movimiento suave */
+  border-radius: 12px !important;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0 !important;
+}
+
+/* 3. Efecto de "Levitación" (Rellena visualmente al interactuar) */
+.hover-card:hover {
+  transform: translateY(-8px); /* La tarjeta sube un poco */
+  box-shadow: 0 14px 28px rgba(0,0,0,0.1), 0 10px 10px rgba(0,0,0,0.08) !important;
+  border-color: #0d6efd !important; /* El borde se vuelve azul */
+}
+
+/* 4. Decoración de los Badges (Categorías) */
+.badge {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 0.6em 1em;
+}
+
+/* 5. Títulos y Textos para que no se vea vacío */
+.card-title {
+  color: #212529;
+  margin-top: 10px;
+}
+
+.card-text {
+  line-height: 1.5;
+  color: #6c757d;
+  display: -webkit-box;
+  -webkit-line-clamp: 2; /* Corta el texto a 2 líneas para que todas las cards midan lo mismo */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* 6. Botones de Sugerencias (Estilo Pill) */
+.btn-outline-secondary.rounded-pill {
+  transition: all 0.2s;
+  border-color: #dee2e6;
+  color: #6c757d;
+  font-size: 0.85rem;
+}
+
+.btn-outline-secondary.rounded-pill:hover {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: white;
+}
+
+/* 7. Animación para que los resultados aparezcan con estilo */
+@keyframes fadeInCards {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.col {
+  animation: fadeInCards 0.4s ease-out forwards;
+}

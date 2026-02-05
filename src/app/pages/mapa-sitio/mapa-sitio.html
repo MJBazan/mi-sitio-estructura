@@ -1,0 +1,74 @@
+<div class="container mt-5 py-5">
+  <div class="text-center mb-5">
+    <h1 class="fw-bold display-4 text-dark mb-3">MAPA DEL SITIO</h1>
+    <div class="divider-custom neon-glow mx-auto"></div>
+  </div>
+
+  <div class="row g-4 justify-content-center mb-5">
+    <div class="col-md-4">
+      <div class="map-card-dark border-neon-blue">
+        <div class="card-header-neon bg-neon-blue">NAVEGACIÓN</div>
+        <div class="card-body-dark">
+          <ul class="list-unstyled mb-0">
+            <li><a [routerLink]="['/inicio']"><i class="bi bi-chevron-right me-2"></i>Inicio</a></li>
+            <li><a [routerLink]="['/busqueda']"><i class="bi bi-chevron-right me-2"></i>Buscador</a></li>
+            <li><a [routerLink]="['/mapa-sitio']" class="text-info"><i class="bi bi-chevron-right me-2"></i>Mapa del Sitio</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="map-card-dark border-neon-gray">
+        <div class="card-header-neon bg-neon-gray">ESTRUCTURA</div>
+        <div class="card-body-dark">
+          <ul class="list-unstyled mb-0">
+            <li><a [routerLink]="['/elementos-sitio']"><i class="bi bi-chevron-right me-2"></i>Catálogo</a></li>
+            <li class="item-child"><i class="bi bi-chevron-right me-2"></i>Header</li>
+            <li class="item-child"><i class="bi bi-chevron-right me-2"></i>Main Content</li>
+            <li class="item-child"><i class="bi bi-chevron-right me-2"></i>Footer</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="map-card-dark border-neon-red">
+        <div class="card-header-neon bg-neon-red">DOCUMENTACIÓN</div>
+        <div class="card-body-dark">
+          <ul class="list-unstyled mb-0">
+            <li><a [routerLink]="['/breadcrumbs']"><i class="bi bi-chevron-right me-2"></i>Breadcrumbs</a></li>
+            <li><a [routerLink]="['/menu']"><i class="bi bi-chevron-right me-2"></i>Config. Menú</a></li>
+            <li class="text-muted opacity-50"><i class="bi bi-chevron-right me-2"></i>Guías PDF</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+      <div class="gradient-border-box">
+        <div class="explanation-content p-4 p-md-5">
+          <h3 class="fw-bold mb-4">
+            <i class="bi bi-info-circle-fill text-info me-2"></i> 
+            ¿Qué es un Mapa del Sitio en Programación?
+          </h3>
+          <p class="opacity-75 lead">
+            Un <strong>Sitemap</strong> es una estructura jerárquica que representa la arquitectura de la información de un sitio web. Ayuda a los desarrolladores a organizar las rutas y a los usuarios a entender la profundidad del contenido.
+          </p>
+          
+          <div class="code-example-box mt-4 p-3">
+            <span class="text-info fw-bold small">Visualización lógica:</span>
+            <pre class="mb-0 mt-2 text-white-50">
+Root (/)
+└── Paginas
+    ├── Inicio
+    └── Documentacion
+        └── Mapa</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

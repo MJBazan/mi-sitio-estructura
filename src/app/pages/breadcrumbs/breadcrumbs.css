@@ -1,0 +1,52 @@
+/* Estilo del Breadcrumb Principal */
+.custom-breadcrumb {
+  background: linear-gradient(90deg, #1a1a2e 0%, #16213e 100%) !important;
+  padding: 1.2rem 2.5rem;
+  border-radius: 100px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.breadcrumb-item a {
+  color: #00d2ff; /* Color Neón suave */
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.breadcrumb-item a:hover {
+  color: #ffffff;
+  text-shadow: 0 0 10px rgba(0, 210, 255, 0.5);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+  content: "»";
+  color: #fa5252;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.breadcrumb-item.active {
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+/* Estilo de Terminal para el código */
+.bg-code-terminal {
+  background-color: #0d1117;
+  color: #c9d1d9;
+  font-family: 'Fira Code', monospace;
+}
+
+/* Tarjetas Informativas */
+.card {
+  transition: transform 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.badge {
+  padding: 8px 15px;
+  border-radius: 8px;
+}

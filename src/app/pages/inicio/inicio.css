@@ -1,0 +1,23 @@
+/* Estilos para la página de inicio */
+.container {
+    max-width: 1200px;
+}
+
+/* El bloque oscuro de arriba */
+.bg-dark {
+    background: linear-gradient(135deg, #1e1e2f 0%, #0d0d0d 100%) !important;
+}
+
+/* Animación para los iconos */
+.feature-icon {
+    transition: transform 0.3s ease;
+}
+
+.feature:hover .feature-icon {
+    transform: scale(1.2) rotate(5deg);
+}
+
+.feature h3 {
+    margin-top: 1rem;
+    font-weight: 700;
+}

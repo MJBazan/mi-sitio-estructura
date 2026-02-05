@@ -1,0 +1,22 @@
+<!-- Página de error 404 (No encontrado) -->
+<!-- Analogía: Es un callejón sin salida con un cartel que dice "Te has perdido". -->
+<div class="container-fluid vh-100 d-flex align-items-center justify-content-center bg-dark-404">
+  <div class="text-center">
+    <h1 class="display-1 fw-bold error-number">404</h1>
+    
+    <div class="gradient-border-box mx-auto mb-4" style="max-width: 500px;">
+      <div class="explanation-content p-4">
+        <h2 class="fw-bold text-white mb-3">¡Oops! Ruta Perdida</h2>
+        <p class="text-white-50 lead">
+          Parece que el enlace que seguiste está roto o la página ha sido movida a otra dimensión.
+        </p>
+        <hr class="border-secondary">
+        <p class="small text-info">Código de estado: HTTP_NOT_FOUND</p>
+      </div>
+    </div>
+
+    <a [routerLink]="['/inicio']" class="btn btn-neon-home px-5 py-3 rounded-pill">
+      <i class="bi bi-house-fill me-2"></i> VOLVER AL INICIO
+    </a>
+  </div>
+</div>

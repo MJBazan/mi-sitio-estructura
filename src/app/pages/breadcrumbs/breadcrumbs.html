@@ -1,0 +1,73 @@
+<div class="container mt-5">
+  <nav aria-label="breadcrumb">
+    <ol class="breadcrumb custom-breadcrumb shadow-lg mb-5">
+      <li class="breadcrumb-item">
+        <a [routerLink]="['/inicio']"><i class="bi bi-house-door-fill"></i> Inicio</a>
+      </li>
+      <li class="breadcrumb-item">
+        <a [routerLink]="['/elementos-sitio']">Componentes</a>
+      </li>
+      <li class="breadcrumb-item active" aria-current="page">Migas de Pan</li>
+    </ol>
+  </nav>
+
+  <div class="row g-4">
+    <div class="col-lg-8">
+      <div class="card bg-dark text-white border-0 rounded-5 shadow p-4">
+        <h2 class="fw-bold text-danger mb-4">¿Qué son los Breadcrumbs?</h2>
+        <p class="lead opacity-75">
+          Son una técnica de navegación secundaria que revela la ubicación del usuario en un sitio web. 
+          Su nombre viene del cuento de "Hansel y Gretel", indicando el camino de regreso.
+        </p>
+        <hr class="opacity-25 my-4">
+        <h4 class="fw-bold mb-3">¿Cuándo utilizarlos?</h4>
+        <ul class="list-unstyled opacity-75">
+          <li><i class="bi bi-check2-circle text-success me-2"></i> En sitios con grandes jerarquías (más de 3 niveles).</li>
+          <li><i class="bi bi-check2-circle text-success me-2"></i> En e-commerce para filtrar por categorías.</li>
+          <li><i class="bi bi-check2-circle text-success me-2"></i> Para mejorar el SEO (Google los lee para entender tu sitio).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="col-lg-4">
+      <div class="card h-100 border-0 shadow-sm rounded-5 overflow-hidden">
+        <div class="p-4 bg-light">
+          <h5 class="fw-bold mb-4">Tipos Comunes</h5>
+          
+          <div class="mb-4">
+            <span class="badge bg-primary mb-2">Basados en Jerarquía</span>
+            <p class="small text-muted">Indican dónde estás en la estructura (Inicio > Ropa > Camisas).</p>
+          </div>
+
+          <div class="mb-4">
+            <span class="badge bg-success mb-2">Basados en Atributos</span>
+            <p class="small text-muted">Comunes en filtros (Inicio > Calzado > Talla 42 > Color Rojo).</p>
+          </div>
+
+          <div>
+            <span class="badge bg-warning text-dark mb-2">Basados en Historial</span>
+            <p class="small text-muted">Funcionan como un botón "Atrás" inteligente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-5">
+    <div class="card bg-dark border-0 rounded-4 overflow-hidden">
+      <div class="card-header bg-secondary bg-opacity-25 border-0 text-white p-3">
+        <i class="bi bi-code-slash me-2"></i> Ejemplo de Código HTML
+      </div>
+      <div class="card-body bg-code-terminal p-4">
+        <pre><code class="text-info">
+&lt;nav aria-label="breadcrumb"&gt;
+  &lt;ol class="breadcrumb"&gt;
+    &lt;li class="breadcrumb-item"&gt;&lt;a href="#"&gt;Inicio&lt;/a&gt;&lt;/li&gt;
+    &lt;li class="breadcrumb-item active"&gt;Página Actual&lt;/li&gt;
+  &lt;/ol&gt;
+&lt;/nav&gt;
+        </code></pre>
+      </div>
+    </div>
+  </div>
+</div>

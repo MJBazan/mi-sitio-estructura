@@ -1,0 +1,115 @@
+<div class="container mt-5">
+  <div class="row align-items-center mb-5 py-4 bg-dark text-white rounded-5 shadow-lg px-4 text-center">
+    <div class="col-12">
+      <h1 class="display-4 fw-bold mb-2">Componentes Clave del Diseño Web</h1>
+      <p class="lead opacity-75">Explora los componentes fundamentales que dan vida a tu sitio.</p>
+    </div>
+  </div>
+
+  <div class="row g-4 justify-content-center">
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 custom-card border-0 shadow">
+        <div class="card-top bg-gradient-purple">
+          <span class="text-overline">DATA STRUCTURE</span>
+          <div class="icon-badge shadow">
+            <i class="bi bi-layout-text-window-reverse"></i>
+          </div>
+        </div>
+        <div class="card-bottom">
+          <h4 class="fw-bold">Header</h4>
+          <p class="text-muted small">La sección superior que contiene el logo y la navegación principal.</p>
+          <button class="btn btn-dark rounded-pill px-4 btn-sm" data-bs-toggle="modal" data-bs-target="#modalHeader">
+            Ver Detalle
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 custom-card border-0 shadow">
+        <div class="card-top bg-gradient-green">
+          <span class="text-overline">DATA CONTENT</span>
+          <div class="icon-badge shadow">
+            <i class="bi bi-body-text"></i>
+          </div>
+        </div>
+        <div class="card-bottom">
+          <h4 class="fw-bold">Main Content</h4>
+          <p class="text-muted small">El corazón de la página donde reside la información más importante.</p>
+          <button class="btn btn-dark rounded-pill px-4 btn-sm" data-bs-toggle="modal" data-bs-target="#modalMain">
+            Ver Detalle
+          </button>
+        </div>
+      </div>
+    </div>
+
+   <div class="col-md-6 col-lg-4">
+  <div class="card h-100 custom-card border-0 shadow">
+    <div class="card-top bg-gradient-red">
+      <span class="text-overline">DATA FOOTER</span>
+      <div class="icon-badge shadow">
+        <i class="bi bi-window-dash"></i> 
+      </div>
+    </div>
+    <div class="card-bottom">
+      <h4 class="fw-bold">Footer</h4>
+      <p class="text-muted small">Pie de página con datos legales, redes sociales y contacto.</p>
+      <button class="btn btn-dark rounded-pill px-4 btn-sm" data-bs-toggle="modal" data-bs-target="#modalFooter">
+        Ver Detalle
+      </button>
+    </div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalHeader" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 border-0 shadow">
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold">Implementar Header</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <div class="bg-light p-3 rounded-3 mb-3 border bg-code">
+          <code>&lt;header&gt; &lt;nav&gt; ... &lt;/nav&gt; &lt;/header&gt;</code>
+        </div>
+        <p class="small text-muted">Usa la etiqueta semántica para mejorar el SEO y la accesibilidad.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalMain" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 border-0 shadow">
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold">Implementar Main Content</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <div class="bg-light p-3 rounded-3 mb-3 border bg-code">
+          <code>&lt;main&gt; &lt;section&gt; ... &lt;/section&gt; &lt;/main&gt;</code>
+        </div>
+        <p class="small text-muted">Es el contenedor principal de tu contenido único por página.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalFooter" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 border-0 shadow">
+      <div class="modal-header border-0">
+        <h5 class="modal-title fw-bold">Implementar Footer</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-4">
+        <div class="bg-light p-3 rounded-3 mb-3 border bg-code">
+          <code>&lt;footer&gt; © 2026 Mi Sitio Web &lt;/footer&gt;</code>
+        </div>
+        <p class="small text-muted">Incluye enlaces secundarios y avisos legales aquí.</p>
+      </div>
+    </div>
+  </div>
+</div>

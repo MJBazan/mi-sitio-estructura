@@ -1,0 +1,70 @@
+/* Estilo de Tarjetas Oscuras (Unificado con Mapa del Sitio) */
+.map-card-dark {
+    background: #1e1e26;
+    border-radius: 15px;
+    overflow: hidden;
+    height: 100%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.card-header-neon {
+    padding: 12px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+}
+
+.bg-neon-blue { background: linear-gradient(90deg, #00d2ff, #3a7bd5); }
+.bg-neon-gray { background: linear-gradient(90deg, #434343, #000); }
+.bg-neon-red { background: linear-gradient(90deg, #ff416c, #ff4b2b); }
+
+.card-body-dark { padding: 25px; }
+.card-body-dark li {
+    color: #fff !important;
+    padding: 8px 0;
+    display: flex;
+    align-items: center;
+}
+.card-body-dark i { color: #00d2ff; font-size: 0.8rem; }
+
+/* Contenedor de Galería Visual */
+.visual-gallery-card {
+    background: #f8f9fa;
+    border-radius: 20px;
+    border: 1px solid #dee2e6;
+}
+
+.visual-gallery-card img {
+    max-height: 500px;
+    transition: transform 0.3s ease;
+}
+
+.visual-gallery-card img:hover {
+    transform: scale(1.02);
+}
+
+/* Marco Degradado de Explicación */
+.gradient-border-box {
+    background: linear-gradient(45deg, #00d2ff, #ff416c, #3a7bd5);
+    padding: 4px;
+    border-radius: 25px;
+}
+
+.explanation-content {
+    background: #1a1a21;
+    color: white;
+    border-radius: 21px;
+}
+
+.code-example-box {
+    background: rgba(0,0,0,0.5);
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.divider-custom {
+    width: 80px;
+    height: 5px;
+    background: linear-gradient(90deg, #00d2ff, #ff416c);
+    border-radius: 10px;
+}

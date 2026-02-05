@@ -1,0 +1,50 @@
+<!-- Página de Inicio -->
+<!-- Analogía: La recepción o el vestíbulo del edificio. -->
+<div class="container mt-5">
+  <div class="row align-items-center mb-5 py-5 bg-dark text-white rounded-5 shadow-lg px-4">
+    <div class="col-lg-6">
+      <h1 class="display-3 fw-bold mb-3">Guía de Estructura Web</h1>
+      <p class="lead mb-4 text-light">Bienvenido al centro de documentación. Aquí aprenderás cómo se organizan los componentes esenciales de un sitio moderno.</p>
+      <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+  <button type="button" 
+          class="btn btn-primary btn-lg px-4 me-md-2 rounded-pill" 
+          [routerLink]="['/busqueda']">
+    <i class="bi bi-search me-2"></i>Ir al Buscador
+  </button>
+
+  <button type="button" 
+          class="btn btn-outline-light btn-lg px-4 rounded-pill" 
+          [routerLink]="['/mapa-sitio']">
+    Ver Mapa del Sitio
+  </button>
+</div>
+    </div>
+    <div class="col-lg-6 d-none d-lg-block text-center">
+        <i class="bi bi-code-square text-primary" style="font-size: 10rem;"></i>
+    </div>
+  </div>
+
+  <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+    <div class="feature col text-center">
+      <div class="feature-icon d-inline-flex align-items-center justify-content-center fs-2 mb-3">
+        <i class="bi bi-compass text-primary display-4"></i>
+      </div>
+      <h3 class="fs-2 text-body-emphasis">Navegación</h3>
+      <p>Entiende cómo los menús y enlaces ayudan al usuario a no perderse.</p>
+    </div>
+    <div class="feature col text-center">
+      <div class="feature-icon d-inline-flex align-items-center justify-content-center fs-2 mb-3">
+        <i class="bi bi-layers text-success display-4"></i>
+      </div>
+      <h3 class="fs-2 text-body-emphasis">Estructura</h3>
+      <p>Descubre la jerarquía visual y la organización de contenidos en el DOM.</p>
+    </div>
+    <div class="feature col text-center">
+      <div class="feature-icon d-inline-flex align-items-center justify-content-center fs-2 mb-3">
+        <i class="bi bi-bug text-danger display-4"></i>
+      </div>
+      <h3 class="fs-2 text-body-emphasis">Resolución</h3>
+      <p>Aprende a gestionar errores comunes como el famoso 404.</p>
+    </div>
+  </div>
+</div>
